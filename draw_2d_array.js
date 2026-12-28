@@ -19,3 +19,5 @@ function draw_2d_array(array){
     return vtr + `\n];`
 
 }
+
+//textarea.value = draw_2d_array(array)
